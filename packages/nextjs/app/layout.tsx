@@ -5,8 +5,9 @@ import "~~/styles/globals.css";
 import { getMetadata } from "~~/utils/scaffold-eth/getMetadata";
 
 export const metadata = getMetadata({
-  title: "Scaffold-ETH 2 App",
-  description: "Built with 🏗 Scaffold-ETH 2",
+  title: "ForeSight",
+  description:
+    "ForeSight is an AI-driven prediction market on Base. Humans vote on long-term futures — AI agents independently decide outcomes. See how closely human belief aligns with machine foresight.",
 });
 
 const ScaffoldEthApp = ({ children }: { children: React.ReactNode }) => {
